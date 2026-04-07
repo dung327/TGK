@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1038530910156",
+    "firebase_url": "https://tgkk-4a73c-default-rtdb.firebaseio.com",
+    "project_id": "tgkk-4a73c",
+    "storage_bucket": "tgkk-4a73c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038530910156:android:c1fc3f5a7e13c924a7ef69",
+        "android_client_info": {
+          "package_name": "com.example.tgk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhFW9t_Jxi13KgWiueq3IUP6HXkRBfVcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
